@@ -24,6 +24,9 @@ cognifyz/
 ├── Task4_Data_Visualization_and_Reporting.ipynb       # Visualizations & heatmaps
 ├── Railway_Data_Analysis_Report.md                     # Comprehensive stakeholder report
 ├── Railway Data Analysis Report.pdf                    # PDF version of the report
+├── Source_vs_Destination_Stations.png                 # Station comparison visualization
+├── TrainNumber_Stations.png                           # Top stations analysis chart
+├── TrainNumber_vs_Days.png                            # Day-wise distribution chart
 └── README.md                                           # This file
 ```
 
@@ -144,6 +147,23 @@ cognifyz/
 - 15x10 figure size for optimal readability
 - YlGnBu color scheme for professional presentation
 
+## Visualizations Gallery
+
+### Day-wise Train Distribution
+![Train Distribution by Days](TrainNumber_vs_Days.png)
+
+This visualization shows the distribution of trains across different days of the week, clearly highlighting Friday as the peak operational day and identifying low-traffic periods optimal for maintenance scheduling.
+
+### Station Traffic Analysis
+![Top Railway Stations](TrainNumber_Stations.png)
+
+Analysis of the busiest railway stations showing the concentration of train services at major hubs across the Indian railway network.
+
+### Source vs Destination Comparison
+![Source vs Destination Analysis](Source_vs_Destination_Stations.png)
+
+Comparative analysis between source and destination stations, revealing the hub-and-spoke nature of the railway network with major metropolitan stations serving as key connection points.
+
 ## Installation and Setup
 
 ### Prerequisites
@@ -170,10 +190,19 @@ pip install collections
 - **Low Traffic**: Tuesday and Wednesday (optimal for maintenance)
 - **Weekend vs Weekday**: Clear operational distinctions
 
+![Train Distribution by Days](TrainNumber_vs_Days.png)
+*Figure 1: Train frequency distribution across different days of the week*
+
 ### Network Analysis
 - **Major Hubs**: CST-Mumbai, Sealdah, Chennai Beach dominate traffic
 - **Route Concentration**: High frequency between major metropolitan areas
 - **Network Structure**: Hub-and-spoke model evident
+
+![Top Railway Stations](TrainNumber_Stations.png)
+*Figure 2: Top railway stations by train frequency*
+
+![Source vs Destination Analysis](Source_vs_Destination_Stations.png)
+*Figure 3: Source and destination stations traffic comparison*
 
 ### Strategic Implications
 - Infrastructure investment priorities identified
